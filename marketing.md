@@ -5,6 +5,8 @@ Status: DRAFT. Nothing is listed on Gumroad, posted or published. Each step need
 ## Screenshots
 - `promo.png` (same as `01-demo.png`): demo with standards, line and back-calculated unknowns
 - `01-demo.png`: free demo, standards, fitted line, unknown concentrations
+- `02-demo-changed.png`: free demo, unknown responses replaced with four new readings and back-calculated concentrations
+- `03-demo-upsell.png`: free demo, locked weighted-fit button opens the upsell popup
 - Full version (in `calibration-curve-lod-full/`) `02-full.png`: full version, 1/x weighting, LOD/LOQ (both methods), recovery table, saved-method panel
 - Full version (in `calibration-curve-lod-full/`) `03-full-report.png`: full version, report view with the residual and unknown tables
 
