@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lab Calibration Curve – Free Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Lab Calibration Curve <span class="tag">FREE DEMO</span></h1>
+  <a class="buy" id="buyTop" href="#" target="_blank" rel="noopener">Buy the full version</a>
+</header>
+
+<main>
+  <section class="left">
+    <h2>Standards <small>one per line: concentration, response</small></h2>
+    <textarea id="std" spellcheck="false" rows="8"></textarea>
+    <h2>Unknown responses <small>one per line; converted to concentration</small></h2>
+    <textarea id="unk" spellcheck="false" rows="4"></textarea>
+    <div class="row">
+      <button id="sample" class="ghost">Load sample</button>
+      <button id="clear" class="ghost">Clear</button>
+    </div>
+    <div id="error" class="error" hidden></div>
+    <div id="unkOut"></div>
+
+    <div class="disc">Estimates only. A straight-line fit assumes the response is linear over the range you use and the standards are right. Limits of detection and quantitation need your own method validation. Check every result yourself. This is not a validated method or regulatory advice.</div>
+  </section>
+
+  <section class="right">
+    <div class="row between">
+      <h2>Calibration curve</h2>
+      <div class="row">
+        <button class="locked" data-feature="Weighted fits">🔒 Weighted fit</button>
+        <button class="locked" data-feature="LOD and LOQ">🔒 LOD / LOQ</button>
+        <button class="locked" data-feature="Saved methods and export">🔒 Save method / export</button>
+      </div>
+    </div>
+    <div class="kpi" id="kpi"></div>
+    <div id="chart"></div>
+    <p class="hint">Dots are your standards. The line is the unweighted least-squares fit.</p>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="box">
+    <h3 id="mTitle"></h3>
+    <p id="mText"></p>
+    <a class="buy" id="buyModal" href="#" target="_blank" rel="noopener">Buy the full version</a>
+    <button id="mClose" class="ghost">Keep using the demo</button>
+  </div>
+</div>
+
+<footer>Free demo: unweighted straight-line fit and unknown back-calculation. Weighted fits, LOD/LOQ, saved methods and export are in the full version. Everything runs in your browser; nothing is uploaded.</footer>
+<script src="chart.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
