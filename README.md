@@ -2,7 +2,7 @@
 
 A free browser demo of a linear calibration curve for lab work. Enter standards as concentration and response, get the least-squares line and R2, then convert unknown responses into concentrations.
 
-**[Try the free demo](https://tpt-ai.github.io/calibration-curve-lod/)**
+**[Buy the full version](https://tpt12.gumroad.com/l/calibration-curve-lod)** | **[Try the free demo](https://tpt-ai.github.io/calibration-curve-lod/)**
 
 ## Screenshots
 
@@ -37,9 +37,9 @@ A free browser demo of a linear calibration curve for lab work. Enter standards 
 - Recovery per standard and residuals
 - Saved methods, CSV export and print-to-PDF
 
-## Get the full version
+## Buy the full version
 
-**Full version coming soon on Gumroad.** <!-- UPDATE WHEN LISTED: replace this line with [Buy the full version](URL) using the listing's real URL; the expected slug is the repo name. Not live as of 2027-01-01. -->
+**[Buy the full version on Gumroad](https://tpt12.gumroad.com/l/calibration-curve-lod)**
 
 ## Formulas and assumptions
 

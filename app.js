@@ -1,5 +1,5 @@
 (function () {
-  var BUY_URL = "https://tpt12.gumroad.com/l/calibration-curve-lod"; // placeholder: check the listing exists before publishing
+  var BUY_URL = "https://tpt12.gumroad.com/l/calibration-curve-lod";
   var $ = function (id) { return document.getElementById(id); };
   ["buyTop", "buyModal"].forEach(function (id) { $(id).href = BUY_URL; });
 
